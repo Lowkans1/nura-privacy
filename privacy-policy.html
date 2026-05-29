@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nura — Gizlilik Politikası / Privacy Policy</title>
+<style>
+  :root { --rose: #FF6B95; --rose-dark: #C2185B; --ink: #2D2228; --muted: #6B5560; --bg: #FFF5F8; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.7; color: var(--ink); background: var(--bg); margin: 0; padding: 0; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+  header { text-align: center; padding: 40px 0 30px; }
+  .logo { display: inline-flex; align-items: center; justify-content: center;
+    width: 72px; height: 72px; border-radius: 50%;
+    background: linear-gradient(135deg, #FF8FAB, #FF6B95);
+    color: #fff; font-size: 34px; font-weight: 900; margin-bottom: 14px;
+    box-shadow: 0 10px 30px rgba(255,107,149,0.3); }
+  h1 { font-size: 28px; margin: 0; color: var(--rose-dark); }
+  .sub { color: var(--muted); font-size: 14px; margin-top: 6px; }
+  .lang-toggle { text-align: center; margin: 20px 0 40px; }
+  .lang-toggle button { background: #fff; border: 1.5px solid #FFD6E0; color: var(--rose-dark);
+    padding: 8px 20px; border-radius: 20px; font-size: 14px; font-weight: 600; cursor: pointer;
+    margin: 0 4px; transition: all 0.2s; }
+  .lang-toggle button.active { background: var(--rose); color: #fff; border-color: var(--rose); }
+  h2 { font-size: 19px; color: var(--rose-dark); margin-top: 36px;
+    padding-bottom: 8px; border-bottom: 2px solid #FFE0EC; }
+  h3 { font-size: 16px; margin-top: 24px; color: var(--ink); }
+  p, li { font-size: 15px; color: #3D3036; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--rose); }
+  .card { background: #fff; border-radius: 16px; padding: 4px 28px 28px;
+    box-shadow: 0 4px 24px rgba(255,107,149,0.08); margin-top: 10px; }
+  .updated { font-size: 13px; color: var(--muted); text-align: center; margin-top: 40px; }
+  .hidden { display: none; }
+  .contact-box { background: #FFF0F5; border-radius: 12px; padding: 16px 20px; margin-top: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">N</div>
+    <h1>Nura</h1>
+    <div class="sub">Gizlilik Politikası · Privacy Policy</div>
+  </header>
+
+  <div class="lang-toggle">
+    <button id="btn-tr" class="active" onclick="setLang('tr')">Türkçe</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- ════════════════ TÜRKÇE ════════════════ -->
+  <div id="lang-tr" class="card">
+    <h2>Giriş</h2>
+    <p>Nura ("uygulama", "biz"), regl ve döngü takibi yapmanıza yardımcı olan bir mobil uygulamadır.
+    Gizliliğiniz bizim için önemlidir. Bu politika, hangi verileri topladığımızı, nasıl kullandığımızı
+    ve haklarınızı açıklar.</p>
+
+    <h2>Topladığımız Veriler</h2>
+    <h3>Hesap Bilgileri</h3>
+    <ul>
+      <li>E-posta adresi ve ad (kayıt olduğunuzda)</li>
+      <li>Apple veya Google ile giriş yaptığınızda bu sağlayıcılardan gelen temel kimlik bilgileri</li>
+      <li>Misafir girişinde herhangi bir kişisel bilgi alınmaz</li>
+    </ul>
+
+    <h3>Sağlık ve Döngü Verileri</h3>
+    <ul>
+      <li>Regl tarihleri, döngü uzunluğu, belirtiler</li>
+      <li>Ruh hali, enerji, uyku, kilo ve su tüketimi gibi günlük kayıtlar</li>
+      <li>İsteğe bağlı olarak bağladığınızda Apple Health / Google Fit verileri</li>
+    </ul>
+    <p>Bu veriler yalnızca size kişisel takip ve tahminler sunmak için kullanılır.
+    Sağlık verileriniz reklam amacıyla <strong>asla</strong> kullanılmaz veya satılmaz.</p>
+
+    <h3>Yapay Zeka (Nura AI) Kullanımı</h3>
+    <p>Nura AI'ya sorduğunuz sorular, yanıt üretilmesi amacıyla yapay zeka servis sağlayıcımıza
+    (Groq / Llama) iletilir. Bu sorular kişisel sağlık tavsiyesi yerine geçmez.</p>
+
+    <h3>Reklam Verileri</h3>
+    <p>Ücretsiz sürümde Google AdMob aracılığıyla reklam gösterilir. AdMob, reklamları kişiselleştirmek
+    için cihaz tanımlayıcıları gibi bilgileri toplayabilir. Premium aboneliğinde reklam gösterilmez.
+    Detay: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>.</p>
+
+    <h2>Verilerin Saklanması</h2>
+    <p>Verileriniz Google Firebase (Firestore) altyapısında güvenli şekilde saklanır.
+    Hesabınızı sildiğinizde verileriniz sistemlerimizden kaldırılır.</p>
+
+    <h2>Üçüncü Taraf Hizmetler</h2>
+    <ul>
+      <li><strong>Firebase</strong> (Google) — kimlik doğrulama ve veri depolama</li>
+      <li><strong>Google AdMob</strong> — reklam gösterimi</li>
+      <li><strong>Groq</strong> — yapay zeka yanıtları</li>
+      <li><strong>Apple / Google Sign-In</strong> — giriş</li>
+    </ul>
+
+    <h2>Çocukların Gizliliği</h2>
+    <p>Uygulama 13 yaş altı çocuklara yönelik değildir. Bilerek 13 yaş altından veri toplamayız.</p>
+
+    <h2>Haklarınız</h2>
+    <ul>
+      <li>Verilerinize erişme ve düzeltme</li>
+      <li>Hesabınızı ve tüm verilerinizi silme</li>
+      <li>Sağlık uygulaması bağlantısını istediğiniz zaman kesme</li>
+    </ul>
+
+    <h2>Abonelikler</h2>
+    <p>Premium abonelikler Google Play veya App Store üzerinden yönetilir. Otomatik yenilenir;
+    istediğiniz zaman mağaza hesabınızdan iptal edebilirsiniz.</p>
+
+    <h2>Değişiklikler</h2>
+    <p>Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişikliklerde uygulama içinde bilgilendiririz.</p>
+
+    <h2>İletişim</h2>
+    <div class="contact-box">
+      Sorularınız için: <a href="mailto:volkanagbalbs@gmail.com">volkanagbalbs@gmail.com</a>
+    </div>
+  </div>
+
+  <!-- ════════════════ ENGLISH ════════════════ -->
+  <div id="lang-en" class="card hidden">
+    <h2>Introduction</h2>
+    <p>Nura ("the app", "we") is a mobile application that helps you track your menstrual cycle.
+    Your privacy matters to us. This policy explains what data we collect, how we use it, and your rights.</p>
+
+    <h2>Data We Collect</h2>
+    <h3>Account Information</h3>
+    <ul>
+      <li>Email address and name (when you register)</li>
+      <li>Basic identity information from Apple or Google when you sign in with them</li>
+      <li>No personal information is collected for guest sign-in</li>
+    </ul>
+
+    <h3>Health and Cycle Data</h3>
+    <ul>
+      <li>Period dates, cycle length, symptoms</li>
+      <li>Daily logs such as mood, energy, sleep, weight, and water intake</li>
+      <li>Apple Health / Google Fit data, only if you choose to connect them</li>
+    </ul>
+    <p>This data is used solely to provide you with personal tracking and predictions.
+    Your health data is <strong>never</strong> used for advertising or sold.</p>
+
+    <h3>Artificial Intelligence (Nura AI)</h3>
+    <p>Questions you ask Nura AI are sent to our AI service provider (Groq / Llama) to generate responses.
+    These responses are not a substitute for professional medical advice.</p>
+
+    <h3>Advertising Data</h3>
+    <p>The free version displays ads via Google AdMob. AdMob may collect information such as device
+    identifiers to personalize ads. No ads are shown with a Premium subscription.
+    See: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h2>Data Storage</h2>
+    <p>Your data is securely stored on Google Firebase (Firestore) infrastructure.
+    When you delete your account, your data is removed from our systems.</p>
+
+    <h2>Third-Party Services</h2>
+    <ul>
+      <li><strong>Firebase</strong> (Google) — authentication and data storage</li>
+      <li><strong>Google AdMob</strong> — advertising</li>
+      <li><strong>Groq</strong> — AI responses</li>
+      <li><strong>Apple / Google Sign-In</strong> — login</li>
+    </ul>
+
+    <h2>Children's Privacy</h2>
+    <p>The app is not intended for children under 13. We do not knowingly collect data from anyone under 13.</p>
+
+    <h2>Your Rights</h2>
+    <ul>
+      <li>Access and correct your data</li>
+      <li>Delete your account and all your data</li>
+      <li>Disconnect health app integration at any time</li>
+    </ul>
+
+    <h2>Subscriptions</h2>
+    <p>Premium subscriptions are managed through Google Play or the App Store. They renew automatically;
+    you can cancel anytime from your store account.</p>
+
+    <h2>Changes</h2>
+    <p>We may update this policy from time to time. We will notify you in-app of significant changes.</p>
+
+    <h2>Contact</h2>
+    <div class="contact-box">
+      For questions: <a href="mailto:volkanagbalbs@gmail.com">volkanagbalbs@gmail.com</a>
+    </div>
+  </div>
+
+  <p class="updated">Son güncelleme / Last updated: 29.05.2026</p>
+</div>
+
+<script>
+function setLang(l) {
+  document.getElementById('lang-tr').classList.toggle('hidden', l !== 'tr');
+  document.getElementById('lang-en').classList.toggle('hidden', l !== 'en');
+  document.getElementById('btn-tr').classList.toggle('active', l === 'tr');
+  document.getElementById('btn-en').classList.toggle('active', l === 'en');
+  document.documentElement.lang = l;
+}
+</script>
+</body>
+</html>
